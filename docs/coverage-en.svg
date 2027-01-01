@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690" role="img" aria-labelledby="title desc">
+<title id="title">Estimated first-response coverage</title>
+<desc id="desc">No skill 14/24, Skill V1 19/24, Skill V2 23/24. No benchmark was run.</desc>
+<rect x="0" y="0" width="1100" height="690" rx="22" fill="#101C30"/>
+<rect x="44" y="38" width="6" height="10" rx="2" fill="#C0CBDF"/>
+<rect x="54" y="34" width="6" height="14" rx="2" fill="#76B4FF"/>
+<rect x="64" y="30" width="6" height="18" rx="2" fill="#67E2BE"/>
+<text x="87" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#BBC8DD" letter-spacing="2">ROBLOX GAME DIRECTOR</text>
+<rect x="824" y="20" width="232" height="40" rx="9" fill="#3E342B"/>
+<text x="940" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFD18D" text-anchor="middle" letter-spacing="1">ESTIMATES ONLY</text>
+<text x="44" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="41" font-weight="700" fill="#F6F8FF" >How much would the first reply cover?</text>
+<text x="44" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" fill="#BBC8DD" >6 example prompts, 4 checks each. No benchmark was run for this comparison.</text>
+<rect x="30" y="173" width="1040" height="109" rx="14" fill="#192942"/>
+<text x="49" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#F6F8FF" >Total coverage</text>
+<text x="49" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#BBC8DD" >Out of 24 checks</text>
+<text x="376" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#C0CBDF" >No skill</text>
+<text x="376" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#F6F8FF" >14</text>
+<text x="434" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#BBC8DD" >/ 24</text>
+<text x="616" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#76B4FF" >Skill V1</text>
+<text x="616" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#F6F8FF" >19</text>
+<text x="674" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#BBC8DD" >/ 24</text>
+<text x="856" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#67E2BE" >Skill V2</text>
+<text x="856" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#F6F8FF" >23</text>
+<text x="914" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#BBC8DD" >/ 24</text>
+<text x="48" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" fill="#F6F8FF" >Map only</text>
+<rect x="376" y="303" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="415" y="303" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="454" y="303" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="493" y="303" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="544" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#C0CBDF" >3</text>
+<rect x="616" y="303" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="655" y="303" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="694" y="303" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="733" y="303" width="34" height="19" rx="4" fill="#76B4FF"/>
+<text x="784" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#76B4FF" >4</text>
+<rect x="856" y="303" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="895" y="303" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="934" y="303" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="973" y="303" width="34" height="19" rx="4" fill="#67E2BE"/>
+<text x="1024" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#67E2BE" >4</text>
+<rect x="44" y="340" width="1012" height="1" rx="0" fill="#2A3950"/>
+<text x="48" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" fill="#F6F8FF" >Truck racing</text>
+<rect x="376" y="357" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="415" y="357" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="454" y="357" width="34" height="19" rx="4" fill="#33435C"/>
+<rect x="493" y="357" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="544" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#C0CBDF" >2</text>
+<rect x="616" y="357" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="655" y="357" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="694" y="357" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="733" y="357" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="784" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#76B4FF" >3</text>
+<rect x="856" y="357" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="895" y="357" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="934" y="357" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="973" y="357" width="34" height="19" rx="4" fill="#67E2BE"/>
+<text x="1024" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#67E2BE" >4</text>
+<rect x="44" y="394" width="1012" height="1" rx="0" fill="#2A3950"/>
+<text x="48" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" fill="#F6F8FF" >Wildlife viewing</text>
+<rect x="376" y="411" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="415" y="411" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="454" y="411" width="34" height="19" rx="4" fill="#33435C"/>
+<rect x="493" y="411" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="544" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#C0CBDF" >2</text>
+<rect x="616" y="411" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="655" y="411" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="694" y="411" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="733" y="411" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="784" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#76B4FF" >3</text>
+<rect x="856" y="411" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="895" y="411" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="934" y="411" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="973" y="411" width="34" height="19" rx="4" fill="#67E2BE"/>
+<text x="1024" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#67E2BE" >4</text>
+<rect x="44" y="448" width="1012" height="1" rx="0" fill="#2A3950"/>
+<text x="48" y="482" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" fill="#F6F8FF" >Mobile HUD</text>
+<rect x="376" y="465" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="415" y="465" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="454" y="465" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="493" y="465" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="544" y="482" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#C0CBDF" >3</text>
+<rect x="616" y="465" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="655" y="465" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="694" y="465" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="733" y="465" width="34" height="19" rx="4" fill="#76B4FF"/>
+<text x="784" y="482" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#76B4FF" >4</text>
+<rect x="856" y="465" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="895" y="465" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="934" y="465" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="973" y="465" width="34" height="19" rx="4" fill="#67E2BE"/>
+<text x="1024" y="482" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#67E2BE" >4</text>
+<rect x="44" y="502" width="1012" height="1" rx="0" fill="#2A3950"/>
+<text x="48" y="536" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" fill="#F6F8FF" >Shared lift</text>
+<rect x="376" y="519" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="415" y="519" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="454" y="519" width="34" height="19" rx="4" fill="#33435C"/>
+<rect x="493" y="519" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="544" y="536" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#C0CBDF" >2</text>
+<rect x="616" y="519" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="655" y="519" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="694" y="519" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="733" y="519" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="784" y="536" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#76B4FF" >3</text>
+<rect x="856" y="519" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="895" y="519" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="934" y="519" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="973" y="519" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="1024" y="536" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#67E2BE" >3</text>
+<rect x="44" y="556" width="1012" height="1" rx="0" fill="#2A3950"/>
+<text x="48" y="590" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" fill="#F6F8FF" >Economy balance</text>
+<rect x="376" y="573" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="415" y="573" width="34" height="19" rx="4" fill="#C0CBDF"/>
+<rect x="454" y="573" width="34" height="19" rx="4" fill="#33435C"/>
+<rect x="493" y="573" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="544" y="590" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#C0CBDF" >2</text>
+<rect x="616" y="573" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="655" y="573" width="34" height="19" rx="4" fill="#76B4FF"/>
+<rect x="694" y="573" width="34" height="19" rx="4" fill="#33435C"/>
+<rect x="733" y="573" width="34" height="19" rx="4" fill="#33435C"/>
+<text x="784" y="590" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#76B4FF" >2</text>
+<rect x="856" y="573" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="895" y="573" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="934" y="573" width="34" height="19" rx="4" fill="#67E2BE"/>
+<rect x="973" y="573" width="34" height="19" rx="4" fill="#67E2BE"/>
+<text x="1024" y="590" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#67E2BE" >4</text>
+<rect x="44" y="615" width="1012" height="1" rx="0" fill="#3A495E"/>
+<rect x="48" y="644" width="26" height="15" rx="3" fill="#67E2BE"/>
+<text x="88" y="659" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#BBC8DD" >Each filled block represents one expected check.</text>
+<text x="1052" y="659" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" fill="#BBC8DD" text-anchor="end">V2 is unreleased.</text>
+</svg>
