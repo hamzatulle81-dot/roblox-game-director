@@ -34,6 +34,23 @@ Pick the row matching the player's repeated verb. Choose one primary verb for a 
 | Mystery investigation | Test a plausible lead or search an optional room | Repeated marks connect evidence across locations | Missing one optional clue cannot exhaust all leads |
 | Cozy farming | Replant now or leave a bed open for pollinators | Water channels and visitors change with planting | A new season preserves a productive fallback |
 
+## Unusual briefs and hybrids
+
+| Genre | Player choice | Physical expression | Failure worth checking |
+| --- | --- | --- | --- |
+| Photography safari | Wait for a clean silhouette or change lens and reposition | Framed gaps between moving reeds | Framing clears only after the capture window ends |
+| Whitewater rafting | Commit to a fast drop or ferry to calmer water | Foam lines expose a cross-current | A full crew cannot steer back from the eddy |
+| Detective time loop | Revisit an alibi or alter a scheduled encounter | A clock tower shadows the district currently active | Reset preserves the wrong clue or loses validated knowledge |
+| Restoration workshop | Reveal original paint or leave patina intact | A test patch previews both finishes | Undo damages another player's adjacent work |
+| Flight courier | Climb for a tailwind or skim through a shorter pass | Wind socks and cropped clouds show air corridors | A loaded craft stalls with no visible diversion |
+| Precision parking | Reverse from a wide angle or set up a multi-point turn | Bay markings expose wheel offset | Rear camera crosses the wall before the vehicle does |
+| Rescue coordination | Stabilize the route or move the stretcher now | Tension in a shared line shows remaining slack | A departing carrier leaves a stranded patient |
+| Hidden-object diorama | Rotate the scene or infer the object from its shadow | A clockwork miniature changes its silhouette | One mandatory clue hides behind a fixed mobile control |
+| Ecology sandbox | Protect a nesting site or open a water channel | Plant life traces the new waterline | A dry season permanently removes the only recovery resource |
+| Conveyor factory | Split production or add a buffer before a bottleneck | Queue length and empty hoppers expose throughput | A full output silently deletes stored goods |
+| Expedition roguelite | Bank collected samples or take a deeper branch | A return beacon dims as a storm approaches | A generated branch has no legal extraction state |
+| Fashion runway | Build around the judging theme or surprise with contrast | A mirror shows the actual stage light | A last-second change appears in the lobby but misses judging |
+
 ## Change the loop without multiplying chores
 
 Teach the rule in safety, then vary one meaningful constraint. A flood can reverse a familiar path or expose a shortcut. Keep the original landmark visible so the player can use what they learned. For a sandbox, new tools should expand what a player can express, combine or share.

@@ -62,8 +62,8 @@ class DistributionTest(unittest.TestCase):
     def test_wrapped_markdown_examples(self):
         data = sources()
         body = studio_body(data)
-        self.assertEqual(body.count("```luau"), 3)
-        self.assertEqual(body.count("```"), 6)
+        self.assertEqual(body.count("```luau"), 6)
+        self.assertEqual(body.count("```"), 12)
         for name in MODULES:
             self.assertIn("DirectorTools", body)
             self.assertIn("." + name + ")", body)

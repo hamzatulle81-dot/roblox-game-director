@@ -1,6 +1,6 @@
 # Measurement tools
 
-Use the smallest probe that can falsify an assumption. Each file returns a Luau function and does nothing on its own. Load the selected source as a temporary ModuleScript in an isolated local place or wrap the source in an immediately invoked function through an available Studio tool. The examples assume a DirectorTools folder in ServerStorage. Import the optional local DirectorTools.rbxmx into ServerStorage or create the folder and the four named ModuleScripts from the linked sources. Substitute actual dimensions. Do not leave the modules or dummy geometry in a delivered experience.
+Use the smallest probe that can falsify an assumption. Each file returns a Luau function and does nothing on its own. Load the selected source as a temporary ModuleScript in an isolated local place or wrap the source in an immediately invoked function through an available Studio tool. The examples assume a DirectorTools folder in ServerStorage. Import the optional local DirectorTools.rbxmx into ServerStorage or create the folder and the ten named ModuleScripts from the linked sources. Substitute actual dimensions. Do not leave the modules or dummy geometry in a delivered experience.
 
 | Symptom | Probe | What it can establish |
 | --- | --- | --- |

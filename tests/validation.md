@@ -1,20 +1,26 @@
-# Local validation of 2.0.0
+# Local validation of 3.0.0
 
-These results describe a local test run. The two creator maps were inspected on separate copies. They are not included in the distribution.
+## Studio fixtures
 
-## Studio
+In an isolated local Studio project, 20 existing checks and 38 additional checks passed in Edit and on the Play server. The same 58 checks passed in Edit in a second local place assembled with the generated DirectorTools XML folder. Both temporary fixture folders were removed. The six examples in the guides also executed on the Play server.
 
-The four ModuleScripts were loaded into an isolated Studio place. The 20-case integration fixture passed both in Edit and in Play on the server. A second place loaded the generated model's XML tree under ServerStorage, then ran the fixture again. The five ray checks and the three examples in the measurement guide also ran in the Play server. No test objects remained in the fixture folders.
+| Area | Example verified |
+| --- | --- |
+| Footing | A flat tile, drop, upward step, 35-degree bank and absent surface produced distinct results |
+| RouteScan | A shorter indirect route won and a reachable pit with no exit was flagged separately from an unreachable node |
+| Layout | Two partially overlapping rectangles produced a 100-pixel intersection while adjacent edges produced none |
+| Windows | Overlapping blockers were merged, and two short windows did not satisfy a longer continuous action |
+| Lifecycle | A stale mutation, duplicate application, repeated close and unfinished resource were identified in synthetic events |
+| FrameBudget | Six synthetic durations totaling 120 ms yielded 50 fps and a longest over-budget run of two frames |
 
-A center ray missed a thin obstruction 3.75 studs to the side. The 8-stud-wide sweep reported the obstruction. The example route in Play also detected an avatar occupying its initial volume. Exclude the test driver when checking road geometry alone.
+These are geometry, arithmetic and trace checks. They do not establish that a production game runs well, that a UI receives input, or that a live multiplayer implementation is correct.
 
-## Creator map examples
+## Independent review
 
-- **Circuit.** A 14 × 6 × 14 stud volume was checked on a 380-segment closed route, with its center 3.6 studs above the path. The middle and right paths produced no candidates. A 22-stud left offset produced a sweep hit against a rock support at segment 142. A separate centered 58-stud-wide envelope also found the support. This measured geometry only. No vehicle was driven and no original map was modified.
-- **Observation terrace.** At eye height 24, three stations were aimed toward the same point with 70° vertical perspective. All 25 synthetic sample points at five distances projected inside a 1600 × 900 viewport from each station. At 900 × 1600 the left, center and right counts were 16, 19 and 16. Three sightlines were obstructed across the stations with samples 3 studs above the terrace surfaces. Raising these synthetic points to 6 studs cleared the sampled rays. This does not prove that real animal silhouettes or a mobile HUD are unobstructed.
+A chat-only evaluation handled three separate Turkish prompts. It recognized an obsolete lift callback, preserved a scenery-only request by moving a branch and differentiated two mountain village layouts through the players' actions. This was a qualitative check of V3. It was independent of the estimated version comparison.
 
-## Behavior and distribution
+The English and Turkish charts reuse the six prompts and previous forecasts. The one additional expected check concerns a stale event from a previous ride. The upper score is a subjective forecast with a ceiling. The lower rows count actual files and genre entries. No controlled comparison across the four configurations was performed.
 
-Independent chat-only trials checked a Turkish truck diagnostic, an English economic dead end and a Turkish art-only request. They retained the requested scope, identified the edge offsets, found the negative net income and preserved the pink neon direction. The rest of the prompt matrix is a reusable test plan.
+## Distribution
 
-Ten offline packaging tests check the manifest, XML module fidelity, Markdown links, guide reachability, version, command, deterministic rebuilds and failure cases. Claude runtime behavior, direct import through Claude's web interface, live multiplayer and real device performance were not tested.
+The local build creates a single-folder ZIP, a standalone Studio text and a model with ten ModuleScripts. Tests check dependency reachability, version, invocation, content, model sources, archive isolation and reproducibility. The Claude runtime, live multiplayer behavior, physical devices and adding the model through Studio's import dialog remain unverified.

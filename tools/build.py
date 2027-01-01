@@ -7,10 +7,12 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "roblox-game-director"
 SOURCE = ROOT / "skills" / NAME
-VERSION = "2.0.0"
+VERSION = "3.0.0"
 GUIDES = ("direction", "genres", "world", "art", "routes", "feel", "actors",
-          "progression", "systems", "engineering", "measure", "playtests")
-MODULES = ("Sightlines", "Clearance", "Framing", "Progression")
+          "progression", "systems", "engineering", "measure", "playtests", "signature", "prototypes", "interface",
+          "timing", "variation", "session", "performance", "lab")
+MODULES = ("Sightlines", "Clearance", "Framing", "Progression",
+           "Footing", "RouteScan", "Layout", "Windows", "Lifecycle", "FrameBudget")
 FILES = ("SKILL.md", "agents/openai.yaml",
          *(f"references/{name.lower()}.luau" for name in MODULES),
          *(f"references/{name}.md" for name in GUIDES))
@@ -72,6 +74,14 @@ def studio_body(data):
     text = text.replace("from the linked sources", "from the local skill's references folder")
     text = text.replace("Load its returned function in a temporary command or test context.",
                         "See Measurement tools for the local model and examples.")
+    # Retain fenced examples, headings and tables. Compact prose for the single-body host.
+    lines, fenced = [], False
+    for line in text.splitlines():
+        if line.startswith("```"):
+            fenced = not fenced
+        if line or fenced:
+            lines.append(line)
+    text = "\n".join(lines) + "\n"
     if len(text.splitlines()) >= 500:
         raise ValueError("Review the size of the Studio body")
     return text

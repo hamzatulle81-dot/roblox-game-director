@@ -12,7 +12,7 @@ The truck's turning envelope determines street width. A crane above the roofs ma
 
 The crane now frames a changing reflection. Offset two viewing platforms so neither player blocks the other. Test both viewpoints at the busiest moment.
 
-## Install V2
+## Install V3
 
 [Download the skill ZIP](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/roblox-game-director.zip) · [Download the Studio Assistant body](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/studio.md) · [Download DirectorTools](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/DirectorTools.rbxmx)
 
@@ -27,17 +27,15 @@ Use the folder [skills/roblox-game-director](skills/roblox-game-director) intact
 
 The upload ZIP contains a single skill folder. GitHub's repository ZIP also contains development files and is unsuitable for direct skill upload. Restart the host or start a fresh session if discovery has not refreshed.
 
-## What changed in V2
+## What changed in V3
 
-The entry point routes requests into twelve guides, including [24 genre examples](skills/roblox-game-director/references/genres.md), [environment art](skills/roblox-game-director/references/art.md), [routes](skills/roblox-game-director/references/routes.md), [actor behavior](skills/roblox-game-director/references/actors.md), [progression](skills/roblox-game-director/references/progression.md) and [engineering diagnosis](skills/roblox-game-director/references/engineering.md).
+The entry point routes requests into twenty guides, including [36 genre examples](skills/roblox-game-director/references/genres.md), [environment art](skills/roblox-game-director/references/art.md), [routes](skills/roblox-game-director/references/routes.md), [actor behavior](skills/roblox-game-director/references/actors.md), [progression](skills/roblox-game-director/references/progression.md) and [engineering diagnosis](skills/roblox-game-director/references/engineering.md).
 
-The optional `DirectorTools.rbxmx` contains four inert ModuleScripts. Import the folder into ServerStorage in an isolated local place. Use [the measurement examples](skills/roblox-game-director/references/measure.md) to run sightline checks, clearance screening, perspective framing and sequential purchase estimates. No test runner or auto-running script is included in the model.
-
-The skill does not install a Studio bridge or grant project access. A chat-only session can produce designs, code and test procedures. Editing a live place, capturing its camera and running playtests require separate tools and authorization. The optional helpers run only when explicitly called. See the [local validation notes](tests/validation.md) for the limits of the checks.
+The optional `DirectorTools.rbxmx` contains ten inert ModuleScripts. Import the folder into ServerStorage in an isolated local place. Use [the measurement examples](skills/roblox-game-director/references/measure.md) to run sightline checks, clearance screening, perspective framing and sequential purchase estimates. The [advanced recipes](skills/roblox-game-director/references/lab.md) cover ground contact, directed routes, screen overlap, uninterrupted action windows, stale events and frame-time spikes. No test runner or auto-running script is included in the model.
 
 ## No skill vs. V1 vs. V2 vs. V3
 
-**V2 is the public release.** V3 is a local development version. The download links above install V2.
+**V3 is now available.**
 
 ![Estimated first-reply coverage out of 24 checks for no skill, V1, V2 and V3 is 14, 19, 23 and 24. The three versions include 12, 24 and 36 genre examples, 5, 12 and 20 guides, and 1, 4 and 10 Luau tools.](docs/coverage-en.svg)
 

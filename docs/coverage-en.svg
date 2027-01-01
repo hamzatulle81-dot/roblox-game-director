@@ -120,8 +120,8 @@
 <text x="51" y="515" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#F5F9FD" text-anchor="start">Package contents</text>
 <text x="1027" y="513" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#BCD0DE" text-anchor="end">Counted from files</text>
 <text x="470" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#70A5FF" text-anchor="middle">V1  ·  Public</text>
-<text x="717" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#61D0CF" text-anchor="middle">V2  ·  Latest</text>
-<text x="946" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#ADDD70" text-anchor="middle">V3  ·  Local</text>
+<text x="717" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#61D0CF" text-anchor="middle">V2  ·  Public</text>
+<text x="946" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#ADDD70" text-anchor="middle">V3  ·  Public</text>
 <rect x="51" y="571" width="976" height="1" rx="0" fill="#354860"/>
 <text x="51" y="602" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" fill="#F5F9FD" text-anchor="start">Genre examples</text>
 <text x="470" y="602" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#70A5FF" text-anchor="middle">12</text>
