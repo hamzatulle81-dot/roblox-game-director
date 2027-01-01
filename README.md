@@ -12,9 +12,9 @@ The truck's turning envelope determines street width. A crane above the roofs ma
 
 The crane now frames a changing reflection. Offset two viewing platforms so neither player blocks the other. Test both viewpoints at the busiest moment.
 
-## Install
+## Install V2
 
-[Download the skill ZIP](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/roblox-game-director.zip) · [Download the Studio Assistant body](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/studio.md)
+[Download the skill ZIP](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/roblox-game-director.zip) · [Download the Studio Assistant body](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/studio.md) · [Download DirectorTools](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/DirectorTools.rbxmx)
 
 Use the folder [skills/roblox-game-director](skills/roblox-game-director) intact. If an installation with that name already exists, compare your edits before replacing it.
 
@@ -23,23 +23,21 @@ Use the folder [skills/roblox-game-director](skills/roblox-game-director) intact
 | [Claude Code](https://code.claude.com/docs/en/skills) | Copy the folder into `~/.claude/skills/` or your project's `.claude/skills/` | `/roblox-game-director Design a two-player puzzle room.` |
 | [Codex](https://developers.openai.com/codex/skills/) | Install the folder in your skills directory, for example `~/.codex/skills/` on Codex desktop or `.agents/skills/` in a project | `$roblox-game-director Review this obby from the checkpoint camera.` |
 | [Claude web or desktop](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | Upload the built `roblox-game-director.zip` in the skills or plugin manager | Ask Claude to use Roblox Game Director |
-| Roblox Studio Assistant with personal skills | Build the bundle below. Use `roblox-game-director` as the name, the description from SKILL.md and `dist/studio.md` as the body | Ask Studio Assistant to use `roblox-game-director` |
+| Roblox Studio Assistant with personal skills | Download the Studio Assistant body. Use `roblox-game-director` as the name, the description from SKILL.md and `dist/studio.md` as the body | Ask Studio Assistant to use `roblox-game-director` |
 
 The upload ZIP contains a single skill folder. GitHub's repository ZIP also contains development files and is unsuitable for direct skill upload. Restart the host or start a fresh session if discovery has not refreshed.
 
-## What it covers
+## What changed in V2
 
-- [12 genre prompts](skills/roblox-game-director/references/genres.md) pair a player decision with a cue and a possible failure.
-- [World and camera](skills/roblox-game-director/references/world.md) covers approach speed, sightlines, clearance, model details and editable handoff. An optional [Luau helper](skills/roblox-game-director/references/sightlines.luau) samples queryable obstructions.
-- [Feel and UI](skills/roblox-game-director/references/feel.md) covers commitment timing, focus, feedback and touch reach.
-- [Systems](skills/roblox-game-director/references/systems.md) follows ownership, concurrency, lifecycle and profiling.
-- [Playtest recipes](skills/roblox-game-director/references/playtests.md) pair normal actions with failure and recovery.
+The entry point routes requests into twelve guides, including [24 genre examples](skills/roblox-game-director/references/genres.md), [environment art](skills/roblox-game-director/references/art.md), [routes](skills/roblox-game-director/references/routes.md), [actor behavior](skills/roblox-game-director/references/actors.md), [progression](skills/roblox-game-director/references/progression.md) and [engineering diagnosis](skills/roblox-game-director/references/engineering.md).
 
-The skill does not install a Studio bridge or grant project access. A chat-only session can produce designs, code and test procedures. Editing a live place, capturing its camera and running playtests require separate tools and authorization. The optional Luau helper runs only when explicitly executed. It does not modify the place.
+The optional `DirectorTools.rbxmx` contains four inert ModuleScripts. Import the folder into ServerStorage in an isolated local place. Use [the measurement examples](skills/roblox-game-director/references/measure.md) to run sightline checks, clearance screening, perspective framing and sequential purchase estimates. No test runner or auto-running script is included in the model.
+
+The skill does not install a Studio bridge or grant project access. A chat-only session can produce designs, code and test procedures. Editing a live place, capturing its camera and running playtests require separate tools and authorization. The optional helpers run only when explicitly called. See the [local validation notes](tests/validation.md) for the limits of the checks.
 
 ## No skill vs. V1 vs. V2 vs. V3
 
-**V1 is the public release.** V2 and V3 are local development versions. The download links above install V1.
+**V2 is the public release.** V3 is a local development version. The download links above install V2.
 
 ![Estimated first-reply coverage out of 24 checks for no skill, V1, V2 and V3 is 14, 19, 23 and 24. The three versions include 12, 24 and 36 genre examples, 5, 12 and 20 guides, and 1, 4 and 10 Luau tools.](docs/coverage-en.svg)
 
@@ -77,7 +75,7 @@ python -m unittest discover -s tests -v
 python tools/build.py
 ```
 
-Outputs are `dist/roblox-game-director.zip` and `dist/studio.md`. The builder limits the ZIP to the release manifest and license. It checks the project's narrow frontmatter format, local links and reachability. The tests also exercise rebuilds and broken references. Run [the behavioral checks](tests/scenarios.md) separately. Passing packaging tests says nothing about a game's playability.
+Outputs are `dist/roblox-game-director.zip`, `dist/studio.md` and `dist/DirectorTools.rbxmx`. The builder limits the ZIP to the release manifest and license. It checks the project's narrow frontmatter format, local links and reachability. The tests also exercise rebuilds and broken references. Run [the behavioral checks](tests/scenarios.md) separately. Passing packaging tests says nothing about a game's playability.
 
 ## Contributing
 

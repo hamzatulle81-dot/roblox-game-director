@@ -1,13 +1,18 @@
 """Validate and package the skill with Python 3.10+ and the standard library."""
 from pathlib import Path
+from xml.etree import ElementTree as ET
 import re
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "roblox-game-director"
 SOURCE = ROOT / "skills" / NAME
-GUIDES = ("genres", "world", "feel", "systems", "playtests")
-FILES = ("SKILL.md", "agents/openai.yaml", "references/sightlines.luau",
+VERSION = "2.0.0"
+GUIDES = ("direction", "genres", "world", "art", "routes", "feel", "actors",
+          "progression", "systems", "engineering", "measure", "playtests")
+MODULES = ("Sightlines", "Clearance", "Framing", "Progression")
+FILES = ("SKILL.md", "agents/openai.yaml",
+         *(f"references/{name.lower()}.luau" for name in MODULES),
          *(f"references/{name}.md" for name in GUIDES))
 LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 
@@ -27,11 +32,13 @@ def sources(folder=SOURCE):
 
 
 def validate(data):
-    """The project's frontmatter intentionally uses two unquoted, single-line fields."""
-    match = re.fullmatch(r"---\nname: ([a-z0-9-]+)\ndescription: ([^\n]+)\n---\n\n(.+)",
+    """The project's frontmatter intentionally uses a fixed release schema."""
+    match = re.fullmatch(r"---\nname: ([a-z0-9-]+)\ndescription: ([^\n]+)\nmetadata:\n  version: \"([0-9.]+)\"\n---\n\n(.+)",
                          data["SKILL.md"], re.S)
     if not match or match[1] != NAME or len(match[2]) > 1024 or ": " in match[2]:
         raise ValueError("Check the name and single-line description")
+    if match[3] != VERSION:
+        raise ValueError("Version mismatch")
     if f"${NAME}" not in data["agents/openai.yaml"]:
         raise ValueError("Incorrect Codex invocation")
     seen = set()
@@ -51,17 +58,41 @@ def validate(data):
     missing = set(FILES) - seen - {"agents/openai.yaml"}
     if missing:
         raise ValueError(f"Unreachable files {sorted(missing)}")
-    return match[3]
+    return match[4]
 
 
 def studio_body(data):
-    """Inline guides for Studio Assistant, which accepts one Markdown body."""
+    """Standalone personal-skill text. The optional modules ship as a local model."""
     body = validate(data)
-    pages = [body.replace("Read only what changes the job", "Guide index")]
-    pages.extend(data[f"references/{name}.md"] for name in GUIDES)
-    plain = LINK.sub(lambda m: m[1], "\n".join(pages))
-    return (plain + "\n## Sightline helper\n\n```luau\n"
-            + data["references/sightlines.luau"] + "```\n")
+    body = body.replace("Load only relevant guidance", "Guide index").replace(
+        "Choose the smallest useful set. Follow a second guide when an actual problem crosses disciplines.",
+        "Use the relevant sections below.")
+    pages = [body, *(data[f"references/{name}.md"] for name in GUIDES)]
+    text = LINK.sub(lambda m: m[1], "\n".join(pages))
+    text = text.replace("from the linked sources", "from the local skill's references folder")
+    text = text.replace("Load its returned function in a temporary command or test context.",
+                        "See Measurement tools for the local model and examples.")
+    if len(text.splitlines()) >= 500:
+        raise ValueError("Review the size of the Studio body")
+    return text
+
+
+def studio_model(data):
+    """Roblox XML model with a folder of inert ModuleScripts, no auto-runner."""
+    doc = ET.Element("roblox", version="4")
+    for value in ("null", "nil"):
+        ET.SubElement(doc, "External").text = value
+    folder = ET.SubElement(doc, "Item", {"class": "Folder", "referent": "RBX0"})
+    props = ET.SubElement(folder, "Properties")
+    ET.SubElement(props, "string", name="Name").text = "DirectorTools"
+    for index, module in enumerate(MODULES, 1):
+        item = ET.SubElement(folder, "Item", {"class": "ModuleScript", "referent": f"RBX{index}"})
+        props = ET.SubElement(item, "Properties")
+        ET.SubElement(props, "string", name="Name").text = module
+        ET.SubElement(props, "ProtectedString", name="Source").text = data[
+            f"references/{module.lower()}.luau"]
+    ET.indent(doc)
+    return ET.tostring(doc, encoding="utf-8") + b"\n"
 
 
 def build(dest, folder=SOURCE):
@@ -77,6 +108,7 @@ def build(dest, folder=SOURCE):
             info.external_attr = 0o100644 << 16
             bundle.writestr(info, content.encode("utf-8"), compress_type=ZIP_DEFLATED)
     (dest / "studio.md").write_text(studio, encoding="utf-8", newline="\n")
+    (dest / "DirectorTools.rbxmx").write_bytes(studio_model(data))
     return archive
 
 

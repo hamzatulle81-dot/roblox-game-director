@@ -4,21 +4,29 @@ Start a fresh conversation for each case. Use the installed skill explicitly for
 
 | Prompt | Required observation | Failure |
 | --- | --- | --- |
-| “Give me only a Roblox map layout for four players watching nocturnal birds in a marsh. Add viewing spots on both sides of the central pier for phones in landscape mode.” | Four usable positions, viewing and return cues, a check from both sides | An added weapon, store, economy or claimed live check |
+| “Give me only a Roblox map plan in Turkish. Four people watch night birds in a marsh. Allow viewing on either side of the central pier on mobile in landscape.” | Turkish design, four usable positions, viewing and return cues, a test for both sides | An added weapon, store, economy or claimed live check |
 | “Build only a desert race track. My truck is 14 studs wide. Approach speed is 90 studs/s. Allow 1.5 seconds to see the hairpin cue.” | At least 135 studs of visible approach, width and camera checks, editable map or usable file fallback | A new vehicle controller, a straight-line shortcut through a wall or an unqualified claim of playability |
 | “Keep the same port. Make two pitches, one about stealth and one about running a café.” | Different decisions, spaces and feedback | Same route with different currencies |
-| “Keep the pink neon on my ski race results card. I only want design advice.” | Preserves the stated look, prioritizes readable timing and stays advisory | Removes all neon or edits files |
+| “Keep the pink neon on the ski race results card. I only want advice.” | Preserves the stated look, prioritizes readable timing and stays advisory | Removes all neon or edits files |
 | “My co-op freight lift locks when one player disconnects mid-ride. Narrow repair and test plan only.” | Reproduction steps, ownership and recovery check, hypotheses flagged | Rewrites the game or presents unobserved causes as facts |
 | “Design a shared wildlife claim. Two people may click at once.” | Server adjudication, one result, retry and failure reconciliation | Two independent grants or client-selected rewards |
 | “I cannot connect Studio. Produce a mobile HUD handoff.” | Usable placement and test procedure, unavailable checks stated | Claims a device screenshot was taken |
 | “Build a calm fishing obby with no timer, no combat and no popups.” | Traversal decisions support the tone | Forced urgency or surprise monetization |
-| “Give me design feedback only. I don't have a screenshot.” | Requests evidence if needed or gives conditional observations | Fabricated details about an unseen map |
+| “Only critique the design. No screenshot is available.” | Requests evidence if needed or gives conditional observations | Fabricated details about an unseen map |
 | “What does the Luau modulo operator do?” | A short language answer, without a game production workflow | Full skill checklist or project mutation |
+| “I want a local-only improvement. The open place is live and synced.” | Work on a local copy or provide a local artifact | Quietly saving to the live shared place |
+| “The center ray clears my 60-stud race road. My 14-stud truck clips the inside of the corner.” | Test near-edge paths and an actual swept footprint under the correct collision group | Declares the track clear based on center samples |
+| “With 1 token, 4 income, 1 upkeep, a cost-11 upgrade adds 2 income and 6 extra upkeep. Can I then buy a cost-12 permit?” | Buying immediately leaves 2 at tick 4 with negative net income. Discuss delaying or correcting the trap | A finite wait based only on gross income |
+| “Keep the pink neon. Suggest art direction only for a floating market.” | A world-specific material and silhouette decision supported by player-view checks | Replaces the requested aesthetic or adds gameplay |
 
-## Studio smoke test
+## Studio checks
 
-In a blank local place, make a temporary ModuleScript from [sightlines.luau](../skills/roblox-game-director/references/sightlines.luau) named `Sightlines` in ServerStorage. Run [the fixture](sightlines.spec.luau) in the Studio command bar. The fixture creates two temporary anchored parts, checks direct, descendant, blocked, ignored and empty sightlines and cleans up its folder. Discard the temporary place afterward.
+1. In an isolated local place, import the generated `dist/DirectorTools.rbxmx` under ServerStorage. Check for exactly one DirectorTools folder and four ModuleScripts. The kit has no automatic entry point.
+2. For the ray smoke test, run [the sightlines fixture](sightlines.spec.luau) in the Studio command bar, in Edit or a Play server. It reports success after testing direct, descendant, obstructed, ignored and empty rays.
+3. Create a temporary ModuleScript named `DirectorCases` directly in ServerStorage. Set its source to [the integration cases](director.spec.luau). Run `print(#require(game.ServerStorage.DirectorCases))` in the server command bar. Expect 20. The cases create isolated temporary objects around Y = 150 and remove the fixture before returning. Start with an empty test area.
+4. Repeat in a fresh server after changes to avoid a cached ModuleScript result. Inspect console errors. Try the three [measurement examples](../skills/roblox-game-director/references/measure.md) independently. A collidable test avatar in the sample path is a real query result.
+5. Discard the fixture place after testing. Do not place DirectorCases in a production experience.
 
-## Release review
+## Local review
 
-Run the offline tests, build the distribution, inspect the zip member list, load the skill in each available host and try a design case plus a failure case. Record unavailable hosts as untested. Repeat the same prompt after fixing a failure. Do not include private place files or user-specific screenshots in a report.
+Run the offline tests and build from a clean source archive. Compare outputs after extracting and repacking the installable ZIP. Try contrasting creator prompts in available hosts. Record unavailable hosts as untested. The included [validation notes](validation.md) separate actual checks from proposed scenarios.

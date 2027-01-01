@@ -1,4 +1,4 @@
 interface:
-  display_name: "Roblox Game Director"
-  short_description: "Build distinct Roblox maps, mechanics and interfaces"
-  default_prompt: "Use $roblox-game-director to build my Roblox brief, check it from the player camera and explain what you verified."
+  display_name: "Roblox Game Director 2"
+  short_description: "Design, build and test Roblox games around a specific brief"
+  default_prompt: "Use $roblox-game-director to interpret my brief, build the requested scope, check it from the player camera and fix the most important failure."

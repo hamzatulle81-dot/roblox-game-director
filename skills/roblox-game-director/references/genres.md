@@ -17,6 +17,23 @@ Pick the row matching the player's repeated verb. Choose one primary verb for a 
 | Rhythm or sports | Commit early for power or react late for placement | A planted foot or compressing spring shows the active instant | Input timing stays legible when visual effects overlap |
 | Exploration RPG | Follow a ridge marker or investigate a lower detour | A broken aqueduct links the two routes visually | Returning players can reorient without an objective arrow |
 
+## More specialized decisions
+
+| Genre | Choice | Cue in the scene | Test |
+| --- | --- | --- | --- |
+| Fishing and boating | Follow deeper currents or cast near cover | Foam catches on the edge of a drop-off | A new player can read the current with audio off |
+| Café management | Batch orders or serve a waiting regular first | Steaming cups mark the shortest freshness window | A blocked counter has a recovery path |
+| Rail or transit simulator | Keep a timetable or wait for a transfer | A connecting train becomes visible across the yard | Late arrival does not strand the next group indefinitely |
+| Building sandbox | Align to a shared grid or make a freeform accent | A preview shows the active joint and occupied cells | Cancel and undo preserve neighboring builds |
+| Creature care | Follow behavior to choose rest, play or food | Posture and preferred shelter change with need | A missed visit still permits a calm return |
+| Asymmetric chase | Risk a noisy rescue or create a diversion | Loose shutters expose the noisy route | The rescued player has a real exit before the next threat |
+| Melee boss fight | Punish a long attack or stay safe for phase two | Weight shift and shadow precede contact | The move remains avoidable on the intended controls |
+| Delivery and logistics | Bundle cargo or make short precise trips | Load height and overhang show capacity | A failed delivery returns the right parcel exactly once |
+| Deck or turn strategy | Spend a scarce counter now or protect a later turn | Next threat is telegraphed on the board | Timeout and reconnect resolve a single turn |
+| Party minigames | Cooperate temporarily or commit to a personal route | Stage settles before the next rule takes effect | Late joiners can observe and participate next round |
+| Mystery investigation | Test a plausible lead or search an optional room | Repeated marks connect evidence across locations | Missing one optional clue cannot exhaust all leads |
+| Cozy farming | Replant now or leave a bed open for pollinators | Water channels and visitors change with planting | A new season preserves a productive fallback |
+
 ## Change the loop without multiplying chores
 
 Teach the rule in safety, then vary one meaningful constraint. A flood can reverse a familiar path or expose a shortcut. Keep the original landmark visible so the player can use what they learned. For a sandbox, new tools should expand what a player can express, combine or share.

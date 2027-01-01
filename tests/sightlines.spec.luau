@@ -1,5 +1,5 @@
 -- Run only in an empty Studio test place. See scenarios.md for setup.
-local check = require(game:GetService("ServerStorage").Sightlines)
+local check = require(game:GetService("ServerStorage").DirectorTools.Sightlines)
 local fixture = Instance.new("Folder")
 fixture.Name = "DirectorSightlineFixture"
 fixture.Parent = workspace
