@@ -14,6 +14,8 @@ The crane now frames a changing reflection. Offset two viewing platforms so neit
 
 ## Install
 
+[Download the skill ZIP](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/roblox-game-director.zip) · [Download the Studio Assistant body](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/studio.md)
+
 Use the folder [skills/roblox-game-director](skills/roblox-game-director) intact. If an installation with that name already exists, compare your edits before replacing it.
 
 | Host | Setup | Example invocation |

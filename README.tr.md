@@ -11,6 +11,8 @@ Roblox projeleri için Claude Code, Claude, Codex ve Roblox Studio Assistant ile
 
 ## Kurulum
 
+[Beceri paketini indir](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/roblox-game-director.zip) · [Studio Assistant metnini indir](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/studio.md)
+
 [roblox-game-director klasörünü](skills/roblox-game-director) içindeki dosyalarla birlikte kullan. Aynı isimde kişisel düzenlemelerin varsa önce karşılaştır.
 
 | Ortam | Kurulum | Çağırma |
