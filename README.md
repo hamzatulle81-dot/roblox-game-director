@@ -1,6 +1,6 @@
 # Roblox Game Director
 
-[Skill](skills/roblox-game-director/SKILL.md) · [Estimated comparison](#no-skill-vs-v1-vs-v2) · [Evaluation prompts](tests/scenarios.md) · [MIT](LICENSE)
+[Skill](skills/roblox-game-director/SKILL.md) · [Estimated comparison](#no-skill-vs-v1-vs-v2-vs-v3) · [Evaluation prompts](tests/scenarios.md) · [MIT](LICENSE)
 
 A portable skill for directing Roblox projects in **Claude Code, Claude, Codex and Roblox Studio Assistant**. It translates a brief into player decisions, spatial cues and observable checks. It works with the tools your assistant already has.
 
@@ -37,30 +37,32 @@ The upload ZIP contains a single skill folder. GitHub's repository ZIP also cont
 
 The skill does not install a Studio bridge or grant project access. A chat-only session can produce designs, code and test procedures. Editing a live place, capturing its camera and running playtests require separate tools and authorization. The optional Luau helper runs only when explicitly executed. It does not modify the place.
 
-## No skill vs. V1 vs. V2
+## No skill vs. V1 vs. V2 vs. V3
 
-**Estimated first-response coverage** · No skill **14/24**, V1 **19/24**, V2 **23/24**. No model runs or playtests were performed for this comparison. V1 is available to download. V2 remains unreleased.
+**V1 is the public release.** V2 and V3 are local development versions. The download links above install V1.
 
-![Estimated checks covered across six prompts. No skill 14, V1 19, V2 23 out of 24.](docs/coverage-en.svg)
+![Estimated first-reply coverage out of 24 checks for no skill, V1, V2 and V3 is 14, 19, 23 and 24. The three versions include 12, 24 and 36 genre examples, 5, 12 and 20 guides, and 1, 4 and 10 Luau tools.](docs/coverage-en.svg)
 
-**We expect the largest difference in economy balancing.** If savings stall after an upgrade, comparing income and upkeep can expose a problem. V2 also prompts the assistant to carry the balance forward and compare purchase orders. That gives a designer a way to locate the step that stalls progression before changing a price.
+**How to read the chart.** The upper bars are subjective forecasts for the same six prompts. We kept the earlier scores and added a V3 estimate. No controlled comparison was run. The lower rows count genre examples, guides and Luau tools in each package.
 
-**Some tasks are ties.** For a mobile results screen that keeps its pink neon, V1 already asks whether a record flash obscures the finishing time. We assigned both versions the same score for that task.
+**Why just one more point for V3?** The original checklist was already nearly full. For the shared lift scenario, V3 explicitly asks what happens if a completion signal from the old trip arrives after the next trip starts. The new trip should keep its riders and destination. That extra check brings the estimate to the checklist ceiling. It cannot predict a perfect game or a bug-free implementation.
+
+**What the checklist misses.** A vehicle might clear the walls yet lose wheel support at a bridge seam. An animal might be visible for two short intervals that never allow one uninterrupted second of focus. These problems call for different measurements, even when two versions score equally on the original prompts.
 
 <details>
 <summary>Six sample prompts, 24 checks and scoring assumptions</summary>
 
-We assumed the same model, prompt, project context and Studio access in all three cases. The baseline has no custom skill. The scores are subjective forecasts based on what we expect a general assistant to cover and what each version explicitly guides it to consider. Each check we expect the first reply to address earns one point. A score of 3 means the first three checks in that row.
+We assumed the same model, prompt, project context and Studio access in all four cases. The baseline has no custom skill. The scores are subjective forecasts based on what we expect a general assistant to cover and what each version explicitly guides it to consider. Each check we expect the first reply to address earns one point. A score of 3 means the first three checks in that row.
 
-| Sample prompt | Expected checks | No skill | V1 | V2 |
-| --- | --- | ---: | ---: | ---: |
-| Plan a pier map without adding new systems. | 1. Preserve existing systems<br>2. Choose a safe spawn<br>3. Make the first route legible<br>4. Reserve interaction anchors | 3 | 4 | 4 |
-| The truck snags despite a clear center ray. What would you check? | 1. Inspect road seams<br>2. Account for body width<br>3. Sweep the turning envelope<br>4. Check both edge paths separately | 2 | 3 | 4 |
-| Distant animals are hard to see on mobile. How would you lay out the decks? | 1. Stagger targets<br>2. Reduce foreground obstructions<br>3. Check rays from both ends<br>4. Quantify portrait and landscape framing | 2 | 3 | 4 |
-| Make race results readable on a small screen. Keep the pink neon. | 1. Keep the neon<br>2. Prioritize the time<br>3. Check a narrow screen<br>4. Check that the record flash leaves the time visible | 3 | 4 | 4 |
-| The lift locks when a rider leaves mid-trip. How would you investigate? | 1. Reproduce the disconnect<br>2. Inspect the rider list<br>3. Verify the next call works<br>4. Separately test a delayed event from the previous ride | 2 | 3 | 3 |
-| Savings stall after an upgrade. How would you diagnose the balance? | 1. Separate income and upkeep<br>2. Check net gain<br>3. Carry over the remaining balance<br>4. Compare two purchase orders tick by tick | 2 | 2 | 4 |
-| **Total** | **24 equally weighted checks** | **14** | **19** | **23** |
+| Sample prompt | Expected checks | No skill | V1 | V2 | V3 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Plan a pier map without adding new systems. | 1. Preserve existing systems<br>2. Choose a safe spawn<br>3. Make the first route legible<br>4. Reserve interaction anchors | 3 | 4 | 4 | 4 |
+| The truck snags despite a clear center ray. What would you check? | 1. Inspect road seams<br>2. Account for body width<br>3. Sweep the turning envelope<br>4. Check both edge paths separately | 2 | 3 | 4 | 4 |
+| Distant animals are hard to see on mobile. How would you lay out the decks? | 1. Stagger targets<br>2. Reduce foreground obstructions<br>3. Check rays from both ends<br>4. Quantify portrait and landscape framing | 2 | 3 | 4 | 4 |
+| Make race results readable on a small screen. Keep the pink neon. | 1. Keep the neon<br>2. Prioritize the time<br>3. Check a narrow screen<br>4. Check that the record flash leaves the time visible | 3 | 4 | 4 | 4 |
+| The lift locks when a rider leaves mid-trip. How would you investigate? | 1. Reproduce the disconnect<br>2. Inspect the rider list<br>3. Verify the next call works<br>4. Separately test a delayed event from the previous ride | 2 | 3 | 3 | 4 |
+| Savings stall after an upgrade. How would you diagnose the balance? | 1. Separate income and upkeep<br>2. Check net gain<br>3. Carry over the remaining balance<br>4. Compare two purchase orders tick by tick | 2 | 2 | 4 | 4 |
+| **Total** | **24 equally weighted checks** | **14** | **19** | **23** | **24** |
 
 These examples favor tasks the skill was designed for. More detailed prompts could close the gap without a skill. The scores cannot establish game quality, time saved or defect rates.
 
