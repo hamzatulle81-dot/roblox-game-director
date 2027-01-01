@@ -1,82 +1,64 @@
 # Roblox Game Director
 
-[Skill](skills/roblox-game-director/SKILL.md) · [Estimated comparison](#no-skill-vs-v1-vs-v2-vs-v3) · [Evaluation prompts](tests/scenarios.md) · [MIT](LICENSE)
+**A free Roblox design skill for Claude Code, Claude, Codex and Roblox Studio Assistant.** Research a reference, plan an original level and check it from the player's camera.
 
-A portable skill for directing Roblox projects in **Claude Code, Claude, Codex and Roblox Studio Assistant**. It translates a brief into player decisions, spatial cues and observable checks. It works with the tools your assistant already has.
+[![Studio map study with foxes, deer and a panda on staggered terraces](docs/grove.jpg)](https://hamzatulle81-dot.github.io/roblox-game-director/)
 
-> “Build a race map through a fishing port. Keep the existing truck. No new scripts.”
+[**Try the interactive demo**](https://hamzatulle81-dot.github.io/roblox-game-director/#demo) · [Watch the 17-second video](https://hamzatulle81-dot.github.io/roblox-game-director/) · [Download V4](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/roblox-game-director.zip) · [MIT](LICENSE)
 
-The truck's turning envelope determines street width. A crane above the roofs marks the hairpin before the driver commits. The route check covers the inside rear wheel and the chase camera. The deliverable stays a map.
+## Can you spot the panda?
 
-> “Use the same port for a quiet two-player photography game.”
+> My wildlife map looks great from above. On mobile, distant animals disappear. Keep my neon signs and current controls. Map only.
 
-The crane now frames a changing reflection. Offset two viewing platforms so neither player blocks the other. Test both viewpoints at the busiest moment.
+Start with the player camera. Trace the whole crossing from both ends of the deck, including the part behind the controls. If a label cuts across the animal, move the sign toward the return route. Keep the neon and the controls intact.
 
-## Install V3
+[![Closer Studio view of a panda crossing the path](docs/panda.jpg)](https://hamzatulle81-dot.github.io/roblox-game-director/#demo)
 
-[Download the skill ZIP](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/roblox-game-director.zip) · [Download the Studio Assistant body](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/studio.md) · [Download DirectorTools](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/DirectorTools.rbxmx)
+These are Studio captures of a map prototype. The [interactive example](https://hamzatulle81-dot.github.io/roblox-game-director/#demo) adds a mock control to show the effect of moving a button when interface changes are allowed. The separate [screen study](https://hamzatulle81-dot.github.io/roblox-game-director/study.html) uses simulated dimensions. In its landscape example, a centered button covers 4,800 square pixels of the crossing. Moving the control to the edge clears it. Verify real input and text on a device.
 
-Use the folder [skills/roblox-game-director](skills/roblox-game-director) intact. If an installation with that name already exists, compare your edits before replacing it.
+## Install
 
-| Host | Setup | Example invocation |
+With the [skills CLI](https://www.skills.sh/docs/faq), run
+
+```sh
+npx skills add hamzatulle81-dot/roblox-game-director
+```
+
+Or choose your host below. Keep the skill folder intact and back up any customizations before updating.
+
+| Host | Setup | Try it |
 | --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/skills) | Copy the folder into `~/.claude/skills/` or your project's `.claude/skills/` | `/roblox-game-director Design a two-player puzzle room.` |
-| [Codex](https://developers.openai.com/codex/skills/) | Install the folder in your skills directory, for example `~/.codex/skills/` on Codex desktop or `.agents/skills/` in a project | `$roblox-game-director Review this obby from the checkpoint camera.` |
-| [Claude web or desktop](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | Upload the built `roblox-game-director.zip` in the skills or plugin manager | Ask Claude to use Roblox Game Director |
-| Roblox Studio Assistant with personal skills | Download the Studio Assistant body. Use `roblox-game-director` as the name, the description from SKILL.md and `dist/studio.md` as the body | Ask Studio Assistant to use `roblox-game-director` |
+| Claude Code | Copy [the folder](skills/roblox-game-director) to `~/.claude/skills/` or your project's `.claude/skills/` | `/roblox-game-director Review the first turn of my race map.` |
+| Codex | Copy the same folder into `~/.codex/skills/` or the project's `.agents/skills/` | `$roblox-game-director Check my menu on a narrow screen.` |
+| Claude with skill uploads | Import the [single-folder ZIP](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/roblox-game-director.zip) | Ask Claude to use Roblox Game Director |
+| Studio Assistant | Create a personal skill with the name and description from [SKILL.md](skills/roblox-game-director/SKILL.md) and the [Studio body](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/studio.md) | Ask for `roblox-game-director` |
 
-The upload ZIP contains a single skill folder. GitHub's repository ZIP also contains development files and is unsuitable for direct skill upload. Restart the host or start a fresh session if discovery has not refreshed.
+Start a fresh session if needed. GitHub’s source ZIP contains development files. The skill grants no Studio access. Research, place editing and playtests depend on available tools and permissions.
 
-## What changed in V3
+## What changed in V4
 
-The entry point routes requests into twenty guides, including [36 genre examples](skills/roblox-game-director/references/genres.md), [environment art](skills/roblox-game-director/references/art.md), [routes](skills/roblox-game-director/references/routes.md), [actor behavior](skills/roblox-game-director/references/actors.md), [progression](skills/roblox-game-director/references/progression.md) and [engineering diagnosis](skills/roblox-game-director/references/engineering.md).
+- [Research the right reference](skills/roblox-game-director/references/research.md) and [read actual gameplay frames](skills/roblox-game-director/references/frames.md). Separate observable facts from design choices.
+- [Connect art and interface](skills/roblox-game-director/references/visual-language.md), [trace interaction states](skills/roblox-game-director/references/interaction-flow.md) and [preserve choices across revisions](skills/roblox-game-director/references/continuity.md).
+- [Compare HUD candidates](skills/roblox-game-director/references/screen-study.md) with an offline Python checker. Try the [worked lookout example](docs/lookout.md).
 
-The optional `DirectorTools.rbxmx` contains ten inert ModuleScripts. Import the folder into ServerStorage in an isolated local place. Use [the measurement examples](skills/roblox-game-director/references/measure.md) to run sightline checks, clearance screening, perspective framing and sequential purchase estimates. The [advanced recipes](skills/roblox-game-director/references/lab.md) cover ground contact, directed routes, screen overlap, uninterrupted action windows, stale events and frame-time spikes. No test runner or auto-running script is included in the model.
+![Guide, genre and Luau tool counts across four versions](docs/coverage-en.svg)
 
-## No skill vs. V1 vs. V2 vs. V3
+[V1](https://github.com/hamzatulle81-dot/roblox-game-director/releases/tag/v1.0.1) · [V2](https://github.com/hamzatulle81-dot/roblox-game-director/releases/tag/v2.0.0) · [V3](https://github.com/hamzatulle81-dot/roblox-game-director/releases/tag/v3.0.0) · [V4](https://github.com/hamzatulle81-dot/roblox-game-director/releases/tag/v4.0.0) · [Historical no-skill comparison and assumptions](docs/forecast.md)
 
-**V3 is now available.**
+## Run the checks
 
-![Estimated first-reply coverage out of 24 checks for no skill, V1, V2 and V3 is 14, 19, 23 and 24. The three versions include 12, 24 and 36 genre examples, 5, 12 and 20 guides, and 1, 4 and 10 Luau tools.](docs/coverage-en.svg)
-
-**How to read the chart.** The upper bars are subjective forecasts for the same six prompts. We kept the earlier scores and added a V3 estimate. No controlled comparison was run. The lower rows count genre examples, guides and Luau tools in each package.
-
-**Why just one more point for V3?** The original checklist was already nearly full. For the shared lift scenario, V3 explicitly asks what happens if a completion signal from the old trip arrives after the next trip starts. The new trip should keep its riders and destination. That extra check brings the estimate to the checklist ceiling. It cannot predict a perfect game or a bug-free implementation.
-
-**What the checklist misses.** A vehicle might clear the walls yet lose wheel support at a bridge seam. An animal might be visible for two short intervals that never allow one uninterrupted second of focus. These problems call for different measurements, even when two versions score equally on the original prompts.
-
-<details>
-<summary>Six sample prompts, 24 checks and scoring assumptions</summary>
-
-We assumed the same model, prompt, project context and Studio access in all four cases. The baseline has no custom skill. The scores are subjective forecasts based on what we expect a general assistant to cover and what each version explicitly guides it to consider. Each check we expect the first reply to address earns one point. A score of 3 means the first three checks in that row.
-
-| Sample prompt | Expected checks | No skill | V1 | V2 | V3 |
-| --- | --- | ---: | ---: | ---: | ---: |
-| Plan a pier map without adding new systems. | 1. Preserve existing systems<br>2. Choose a safe spawn<br>3. Make the first route legible<br>4. Reserve interaction anchors | 3 | 4 | 4 | 4 |
-| The truck snags despite a clear center ray. What would you check? | 1. Inspect road seams<br>2. Account for body width<br>3. Sweep the turning envelope<br>4. Check both edge paths separately | 2 | 3 | 4 | 4 |
-| Distant animals are hard to see on mobile. How would you lay out the decks? | 1. Stagger targets<br>2. Reduce foreground obstructions<br>3. Check rays from both ends<br>4. Quantify portrait and landscape framing | 2 | 3 | 4 | 4 |
-| Make race results readable on a small screen. Keep the pink neon. | 1. Keep the neon<br>2. Prioritize the time<br>3. Check a narrow screen<br>4. Check that the record flash leaves the time visible | 3 | 4 | 4 | 4 |
-| The lift locks when a rider leaves mid-trip. How would you investigate? | 1. Reproduce the disconnect<br>2. Inspect the rider list<br>3. Verify the next call works<br>4. Separately test a delayed event from the previous ride | 2 | 3 | 3 | 4 |
-| Savings stall after an upgrade. How would you diagnose the balance? | 1. Separate income and upkeep<br>2. Check net gain<br>3. Carry over the remaining balance<br>4. Compare two purchase orders tick by tick | 2 | 2 | 4 | 4 |
-| **Total** | **24 equally weighted checks** | **14** | **19** | **23** | **24** |
-
-These examples favor tasks the skill was designed for. More detailed prompts could close the gap without a skill. The scores cannot establish game quality, time saved or defect rates.
-
-</details>
-
-## Build and verify
-
-Use Python 3.10 or newer from the repository root. No third-party Python packages, credentials or network calls are required.
+Use Python 3.10+ at the repository root. No external packages are required.
 
 ```sh
 python -m unittest discover -s tests -v
 python tools/build.py
+python skills/roblox-game-director/scripts/screen_study.py skills/roblox-game-director/assets/marsh.json --html study.html
 ```
 
-Outputs are `dist/roblox-game-director.zip`, `dist/studio.md` and `dist/DirectorTools.rbxmx`. The builder limits the ZIP to the release manifest and license. It checks the project's narrow frontmatter format, local links and reachability. The tests also exercise rebuilds and broken references. Run [the behavioral checks](tests/scenarios.md) separately. Passing packaging tests says nothing about a game's playability.
+The builder produces the ZIP, Studio text and optional [DirectorTools model](https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/DirectorTools.rbxmx) in `dist/`. Import the model into ServerStorage in an isolated test place. Its ten ModuleScripts run only when called. Read the [measurement guide](skills/roblox-game-director/references/measure.md), [advanced examples](skills/roblox-game-director/references/lab.md) and [validation limits](tests/validation.md).
 
-## Contributing
+## Share a case
 
-Include a short creator request, the observed failure, a focused change and a way to retest it. Keep optional guidance in one direct reference. Avoid private project files, third-party assets and machine-specific configuration. If you add a guide, update the manifest and link it from the skill.
+[Open an issue](https://github.com/hamzatulle81-dot/roblox-game-director/issues/new) with the prompt, host, device, expected result and what happened. Remove private project data. Contributions are welcome with a reproducible [test scenario](tests/scenarios.md).
 
-An independent community project. Distributed under the [MIT License](LICENSE).
+[Community launch kit](docs/share.md) · Independent community project · [MIT license](LICENSE)

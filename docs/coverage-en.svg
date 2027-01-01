@@ -1,140 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="740" viewBox="0 0 1080 740" role="img" aria-labelledby="title desc">
-<title id="title">No skill vs. V1, V2 and V3</title>
-<desc id="desc">Estimated first-reply check counts — No skill 14/24, V1 19/24, V2 23/24, V3 24/24.</desc>
-<rect x="0" y="0" width="1080" height="740" rx="20" fill="#0D1B2A"/>
-<rect x="42" y="47" width="6" height="9" rx="2" fill="#91A3BA"/>
-<rect x="52" y="43" width="6" height="13" rx="2" fill="#70A5FF"/>
-<rect x="62" y="39" width="6" height="17" rx="2" fill="#61D0CF"/>
-<rect x="72" y="35" width="6" height="21" rx="2" fill="#ADDD70"/>
-<text x="98" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#BCD0DE" text-anchor="start">ROBLOX GAME DIRECTOR</text>
-<text x="42" y="113" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#F5F9FD" text-anchor="start">No skill vs. V1, V2 and V3</text>
-<text x="43" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#BCD0DE" text-anchor="start">Expected checks in the first reply  ·  6 prompts × 4 checks</text>
-<rect x="779" y="37" width="258" height="46" rx="11" fill="#443422"/>
-<text x="908" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFD397" text-anchor="middle">ESTIMATED COVERAGE</text>
-<text x="43" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#91A3BA" text-anchor="start">No skill</text>
-<rect x="195" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="225" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="255" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="285" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="321" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="351" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="381" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="411" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="447" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="477" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="507" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="537" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="573" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="603" y="195" width="26" height="26" rx="4" fill="#91A3BA"/>
-<rect x="633" y="195" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="663" y="195" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="699" y="195" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="729" y="195" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="759" y="195" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="789" y="195" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="825" y="195" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="855" y="195" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="885" y="195" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="915" y="195" width="26" height="26" rx="4" fill="#2D4055"/>
-<text x="1037" y="219" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#91A3BA" text-anchor="end">14 / 24</text>
-<text x="43" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#70A5FF" text-anchor="start">V1</text>
-<rect x="195" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="225" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="255" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="285" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="321" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="351" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="381" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="411" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="447" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="477" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="507" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="537" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="573" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="603" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="633" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="663" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="699" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="729" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="759" y="251" width="26" height="26" rx="4" fill="#70A5FF"/>
-<rect x="789" y="251" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="825" y="251" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="855" y="251" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="885" y="251" width="26" height="26" rx="4" fill="#2D4055"/>
-<rect x="915" y="251" width="26" height="26" rx="4" fill="#2D4055"/>
-<text x="1037" y="275" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#70A5FF" text-anchor="end">19 / 24</text>
-<text x="43" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#61D0CF" text-anchor="start">V2</text>
-<rect x="195" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="225" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="255" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="285" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="321" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="351" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="381" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="411" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="447" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="477" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="507" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="537" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="573" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="603" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="633" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="663" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="699" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="729" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="759" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="789" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="825" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="855" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="885" y="307" width="26" height="26" rx="4" fill="#61D0CF"/>
-<rect x="915" y="307" width="26" height="26" rx="4" fill="#2D4055"/>
-<text x="1037" y="331" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#61D0CF" text-anchor="end">23 / 24</text>
-<text x="43" y="386" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#ADDD70" text-anchor="start">V3</text>
-<rect x="195" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="225" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="255" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="285" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="321" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="351" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="381" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="411" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="447" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="477" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="507" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="537" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="573" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="603" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="633" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="663" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="699" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="729" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="759" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="789" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="825" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="855" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="885" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<rect x="915" y="363" width="26" height="26" rx="4" fill="#ADDD70"/>
-<text x="1037" y="387" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#ADDD70" text-anchor="end">24 / 24</text>
-<text x="43" y="437" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#BCD0DE" text-anchor="start">These are subjective estimates. No comparative performance test was run.</text>
-<rect x="25" y="470" width="1030" height="247" rx="14" fill="#182A40"/>
-<text x="51" y="515" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#F5F9FD" text-anchor="start">Package contents</text>
-<text x="1027" y="513" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#BCD0DE" text-anchor="end">Counted from files</text>
-<text x="470" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#70A5FF" text-anchor="middle">V1  ·  Public</text>
-<text x="717" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#61D0CF" text-anchor="middle">V2  ·  Public</text>
-<text x="946" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#ADDD70" text-anchor="middle">V3  ·  Public</text>
-<rect x="51" y="571" width="976" height="1" rx="0" fill="#354860"/>
-<text x="51" y="602" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" fill="#F5F9FD" text-anchor="start">Genre examples</text>
-<text x="470" y="602" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#70A5FF" text-anchor="middle">12</text>
-<text x="717" y="602" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#61D0CF" text-anchor="middle">24</text>
-<text x="946" y="602" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ADDD70" text-anchor="middle">36</text>
-<rect x="51" y="615" width="976" height="1" rx="0" fill="#354860"/>
-<text x="51" y="646" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" fill="#F5F9FD" text-anchor="start">Specialist guides</text>
-<text x="470" y="646" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#70A5FF" text-anchor="middle">5</text>
-<text x="717" y="646" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#61D0CF" text-anchor="middle">12</text>
-<text x="946" y="646" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ADDD70" text-anchor="middle">20</text>
-<rect x="51" y="659" width="976" height="1" rx="0" fill="#354860"/>
-<text x="51" y="690" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" fill="#F5F9FD" text-anchor="start">Luau tools</text>
-<text x="470" y="690" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#70A5FF" text-anchor="middle">1</text>
-<text x="717" y="690" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#61D0CF" text-anchor="middle">4</text>
-<text x="946" y="690" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ADDD70" text-anchor="middle">10</text>
+<svg width="1080" height="600" viewBox="0 0 1080 600" xmlns="http://www.w3.org/2000/svg"><rect width="1080" height="600" fill="#0d1c2a" rx="20"/>
+<text x="44" y="54" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#7be6ca" font-weight="600">ROBLOX   /   GAME DIRECTOR                                      01   —   04</text>
+<text x="44" y="112" font-family="Segoe UI,Arial,sans-serif" font-size="41" fill="#e8f5f7" font-weight="600">What changed in the skill?</text>
+<text x="44" y="152" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#afc7d6" font-weight="400">Package contents across four versions. Counts measure scope, not game quality.</text>
+<text x="46" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#e8f5f7" font-weight="600">Guides</text>
+<text x="46" y="268" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#738ca4" font-weight="600">V1</text>
+<rect x="91" y="254" width="190" height="13" rx="6" fill="#253b4c"/><rect x="91" y="254" width="36.54" height="13" rx="6" fill="#738ca4"/>
+<text x="297" y="268" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#738ca4" font-weight="600">5</text>
+<text x="46" y="316" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#8cbcff" font-weight="600">V2</text>
+<rect x="91" y="302" width="190" height="13" rx="6" fill="#253b4c"/><rect x="91" y="302" width="87.69" height="13" rx="6" fill="#8cbcff"/>
+<text x="297" y="316" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#8cbcff" font-weight="600">12</text>
+<text x="46" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#b7b0f8" font-weight="600">V3</text>
+<rect x="91" y="350" width="190" height="13" rx="6" fill="#253b4c"/><rect x="91" y="350" width="146.15" height="13" rx="6" fill="#b7b0f8"/>
+<text x="297" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#b7b0f8" font-weight="600">20</text>
+<text x="46" y="412" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#71e7bd" font-weight="600">V4</text>
+<rect x="91" y="398" width="190" height="13" rx="6" fill="#253b4c"/><rect x="91" y="398" width="190.00" height="13" rx="6" fill="#71e7bd"/>
+<text x="297" y="412" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#71e7bd" font-weight="600">26</text>
+<text x="383" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#e8f5f7" font-weight="600">Genre examples</text>
+<text x="383" y="268" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#738ca4" font-weight="600">V1</text>
+<rect x="428" y="254" width="190" height="13" rx="6" fill="#253b4c"/><rect x="428" y="254" width="63.33" height="13" rx="6" fill="#738ca4"/>
+<text x="634" y="268" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#738ca4" font-weight="600">12</text>
+<text x="383" y="316" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#8cbcff" font-weight="600">V2</text>
+<rect x="428" y="302" width="190" height="13" rx="6" fill="#253b4c"/><rect x="428" y="302" width="126.67" height="13" rx="6" fill="#8cbcff"/>
+<text x="634" y="316" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#8cbcff" font-weight="600">24</text>
+<text x="383" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#b7b0f8" font-weight="600">V3</text>
+<rect x="428" y="350" width="190" height="13" rx="6" fill="#253b4c"/><rect x="428" y="350" width="190.00" height="13" rx="6" fill="#b7b0f8"/>
+<text x="634" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#b7b0f8" font-weight="600">36</text>
+<text x="383" y="412" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#71e7bd" font-weight="600">V4</text>
+<rect x="428" y="398" width="190" height="13" rx="6" fill="#253b4c"/><rect x="428" y="398" width="190.00" height="13" rx="6" fill="#71e7bd"/>
+<text x="634" y="412" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#71e7bd" font-weight="600">36</text>
+<text x="720" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#e8f5f7" font-weight="600">Luau tools</text>
+<text x="720" y="268" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#738ca4" font-weight="600">V1</text>
+<rect x="765" y="254" width="190" height="13" rx="6" fill="#253b4c"/><rect x="765" y="254" width="19.00" height="13" rx="6" fill="#738ca4"/>
+<text x="971" y="268" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#738ca4" font-weight="600">1</text>
+<text x="720" y="316" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#8cbcff" font-weight="600">V2</text>
+<rect x="765" y="302" width="190" height="13" rx="6" fill="#253b4c"/><rect x="765" y="302" width="76.00" height="13" rx="6" fill="#8cbcff"/>
+<text x="971" y="316" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#8cbcff" font-weight="600">4</text>
+<text x="720" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#b7b0f8" font-weight="600">V3</text>
+<rect x="765" y="350" width="190" height="13" rx="6" fill="#253b4c"/><rect x="765" y="350" width="190.00" height="13" rx="6" fill="#b7b0f8"/>
+<text x="971" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#b7b0f8" font-weight="600">10</text>
+<text x="720" y="412" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#71e7bd" font-weight="600">V4</text>
+<rect x="765" y="398" width="190" height="13" rx="6" fill="#253b4c"/><rect x="765" y="398" width="190.00" height="13" rx="6" fill="#71e7bd"/>
+<text x="971" y="412" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#71e7bd" font-weight="600">10</text>
+<path d="M46 459H1032" stroke="#365267"/>
+<text x="46" y="508" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#71e7bd" font-weight="600">V4    /    Reference research, visual analysis and HUD layout checks</text>
+<text x="46" y="551" font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="#c4d6df" font-weight="400">The new offline tool compares two designs across three sample views.</text>
 </svg>

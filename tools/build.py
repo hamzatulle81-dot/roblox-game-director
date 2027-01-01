@@ -1,5 +1,6 @@
 """Validate and package the skill with Python 3.10+ and the standard library."""
 from pathlib import Path
+import posixpath
 from xml.etree import ElementTree as ET
 import re
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
@@ -7,13 +8,14 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "roblox-game-director"
 SOURCE = ROOT / "skills" / NAME
-VERSION = "3.0.0"
+VERSION = "4.0.0"
 GUIDES = ("direction", "genres", "world", "art", "routes", "feel", "actors",
           "progression", "systems", "engineering", "measure", "playtests", "signature", "prototypes", "interface",
-          "timing", "variation", "session", "performance", "lab")
+          "timing", "variation", "session", "performance", "lab",
+          "research", "frames", "visual-language", "continuity", "interaction-flow", "screen-study")
 MODULES = ("Sightlines", "Clearance", "Framing", "Progression",
            "Footing", "RouteScan", "Layout", "Windows", "Lifecycle", "FrameBudget")
-FILES = ("SKILL.md", "agents/openai.yaml",
+FILES = ("SKILL.md", "scripts/screen_study.py", "assets/marsh.json", "agents/openai.yaml",
          *(f"references/{name.lower()}.luau" for name in MODULES),
          *(f"references/{name}.md" for name in GUIDES))
 LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
@@ -53,7 +55,7 @@ def validate(data):
         if not page.endswith(".md"):
             continue
         for _, href in LINK.findall(data[page]):
-            dest = (Path(page).parent / href).as_posix()
+            dest = posixpath.normpath((Path(page).parent / href).as_posix())
             if dest not in data:
                 raise ValueError(f"Unknown skill link {page} -> {href}")
             queue.append(dest)
@@ -66,10 +68,19 @@ def validate(data):
 def studio_body(data):
     """Standalone personal-skill text. The optional modules ship as a local model."""
     body = validate(data)
-    body = body.replace("Load only relevant guidance", "Guide index").replace(
-        "Choose the smallest useful set. Follow a second guide when an actual problem crosses disciplines.",
-        "Use the relevant sections below.")
-    pages = [body, *(data[f"references/{name}.md"] for name in GUIDES)]
+    # The full guides follow immediately. Omit the duplicated routing list.
+    body = body.split("## Load only relevant guidance")[0] + "## Combine checks" + body.split("## Combine checks")[1]
+    # The single-body host has no attached Python or JSON files.
+    pages = [body]
+    for name in GUIDES:
+        page = data[f"references/{name}.md"]
+        if name == "screen-study":
+            page = page.split("For a disputed")[0] + (
+                "Compare simultaneous controls with reserved action regions in a single coordinate space. "
+                "For each viewport subtract insets once. Check clipping, minimum touch size, overlap, contrast "
+                "and the full movement corridor. Use DirectorTools.Layout for rectangles and inspect actual input. "
+                "An optional offline Python comparison is available in the full skill folder.")
+        pages.append(page)
     text = LINK.sub(lambda m: m[1], "\n".join(pages))
     text = text.replace("from the linked sources", "from the local skill's references folder")
     text = text.replace("Load its returned function in a temporary command or test context.",
@@ -81,7 +92,13 @@ def studio_body(data):
             fenced = not fenced
         if line or fenced:
             lines.append(line)
-    text = "\n".join(lines) + "\n"
+    compact = []
+    for i, line in enumerate(lines):
+        if i and lines[i-1].startswith("## ") and line and not line.startswith(("#", "|", "-", "1.", "`")):
+            compact[-1] = "**" + compact[-1][3:] + ".** " + line
+        else:
+            compact.append(line)
+    text = "\n".join(compact) + "\n"
     if len(text.splitlines()) >= 500:
         raise ValueError("Review the size of the Studio body")
     return text

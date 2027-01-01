@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roblox Game Director • A free skill for Claude Code and Codex</title>
+<meta name="description" content="Plan original Roblox maps, check sightlines and test HUD layouts with 26 design guides, 36 genre examples and 10 optional Luau tools.">
+<meta property="og:title" content="Roblox Game Director — Can you spot the panda?"><meta property="og:image" content="https://hamzatulle81-dot.github.io/roblox-game-director/grove.jpg"><meta property="og:url" content="https://hamzatulle81-dot.github.io/roblox-game-director/"><meta property="og:description" content="Try the HUD comparison and get the free Roblox game design skill."><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://hamzatulle81-dot.github.io/roblox-game-director/">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:0 5%;background:#0c1b29;color:#f7fbff;font:18px/1.55 system-ui}nav,footer,.row{display:flex;gap:22px;align-items:center;flex-wrap:wrap}nav,footer{justify-content:space-between;padding:24px 0;font-size:15px}a{color:#8df2c9;text-underline-offset:4px}nav b,small{letter-spacing:2px;font-size:13px;color:#8df2c9}h1,h2{line-height:1.03;letter-spacing:-.045em;margin:.32em 0}h1{font-size:clamp(46px,7vw,86px)}h2{font-size:clamp(32px,4vw,55px)}p{color:#bcd0de;max-width:700px}section{padding:40px 0;border-top:1px solid #34485c}.cta,button{background:#8df2c9;color:#0c1b29;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:9px;border:0;font-size:16px;cursor:pointer}.row{margin:25px 0}figure{margin:0;position:relative}img,video{width:100%;display:block;border-radius:16px}figure b{position:absolute;background:#ffbd69;color:#102134;left:48%;top:46%;transform:translate(-50%,-50%);padding:1.3% 5%;font-size:clamp(11px,2vw,21px);border-radius:7px}figure.edge b{background:#8df2c9;left:84%;top:82%}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#182d3f;padding:20px;border-radius:12px;color:#8df2c9;font-size:16px}footer{border-top:1px solid #34485c}
+</style></head>
+<body><nav><b>RGD &nbsp; / &nbsp; 04</b><a href="https://github.com/hamzatulle81-dot/roblox-game-director">View on GitHub ↗</a></nav>
+<section><small>OPEN SOURCE &nbsp; · &nbsp; MIT</small><h1>Roblox Game Director</h1>
+<p>Give Claude Code, Codex or Studio Assistant a Roblox design brief. Turn references into original maps, readable interfaces and checks you can run in Studio.</p>
+<div class="row"><a class="cta" href="https://github.com/hamzatulle81-dot/roblox-game-director/releases/latest/download/roblox-game-director.zip">Download the skill ↓</a><a href="#demo">Try the HUD demo</a><a href="#install">Install</a></div>
+<video controls playsinline preload="none" poster="grove.jpg" aria-label="A silent comparison of two button positions on a wildlife map" src="director.mp4"></video>
+<p>Can you spot the panda? The same sightline that works in a wide shot can disappear behind a button.</p></section>
+<section id="demo"><small>01 &nbsp; / &nbsp; TRY THE EXAMPLE</small><h2>Keep the subject visible.</h2>
+<p>Move the tracking control. Watch what happens to the panda’s silhouette. This is an illustrative overlay on a Studio capture.</p>
+<figure id="scene"><img src="panda.jpg" alt="A panda on a turquoise path with a snowy ridge behind it"><b>TRACK</b></figure>
+<div class="row"><button id="switch" aria-pressed="false">Move to the edge</button><a href="study.html">See all six layout checks →</a></div>
+<p aria-live="polite" id="note">The centered button hides part of the panda.</p></section>
+<section id="install"><small>02 &nbsp; / &nbsp; QUICK START</small><h2>Bring your own brief.</h2>
+<p>With the skills CLI, run this command and select your agent.</p>
+<pre>npx skills add hamzatulle81-dot/roblox-game-director</pre>
+<p>Or follow the <a href="https://github.com/hamzatulle81-dot/roblox-game-director#install">manual installation guide</a>. Editing a place requires your own Studio connection. Try this prompt first.</p>
+<pre>Review my wildlife map on mobile. Keep the current HUD and pink neon. Which sightline should I test first? Explain what you can verify.</pre>
+<p>Explore <a href="https://github.com/hamzatulle81-dot/roblox-game-director/tree/main/skills/roblox-game-director/references">26 guides</a>, 36 genre examples and 10 optional Luau modules. <a href="https://github.com/hamzatulle81-dot/roblox-game-director/issues">Share a use case</a>.</p></section>
+<footer>Independent community project <a href="https://github.com/hamzatulle81-dot/roblox-game-director/releases">All releases ↗</a></footer>
+<script>
+const btn=document.getElementById('switch');
+btn.onclick=()=>{const edge=document.getElementById('scene').classList.toggle('edge');btn.setAttribute('aria-pressed',String(edge));btn.textContent=edge?'Move to the center':'Move to the edge';document.getElementById('note').textContent=edge?'The subject is clear. Check thumb reach and camera drag on a device.':'The centered button hides part of the panda.'}
+</script></body></html>

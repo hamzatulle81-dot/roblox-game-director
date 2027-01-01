@@ -1,0 +1,194 @@
+{
+  "title": "Marsh lookout · Keep the crossing visible",
+  "minTouch": 44,
+  "minContrast": 4.5,
+  "views": [
+    {
+      "name": "Handset",
+      "size": [
+        720,
+        360
+      ],
+      "insets": [
+        26,
+        28,
+        26,
+        14
+      ],
+      "state": "Focus",
+      "reserve": {
+        "Crossing": [
+          0.2,
+          0.34,
+          0.6,
+          0.3
+        ],
+        "Move": [
+          0.05,
+          0.71,
+          0.18,
+          0.23
+        ]
+      }
+    },
+    {
+      "name": "Portrait",
+      "size": [
+        390,
+        844
+      ],
+      "insets": [
+        14,
+        45,
+        14,
+        34
+      ],
+      "state": "Saved",
+      "reserve": {
+        "Crossing": [
+          0.09,
+          0.32,
+          0.82,
+          0.28
+        ],
+        "Move": [
+          0.04,
+          0.75,
+          0.29,
+          0.18
+        ]
+      }
+    },
+    {
+      "name": "Wide",
+      "size": [
+        1280,
+        720
+      ],
+      "insets": [
+        28,
+        52,
+        28,
+        22
+      ],
+      "state": "Saved",
+      "reserve": {
+        "Crossing": [
+          0.24,
+          0.3,
+          0.52,
+          0.35
+        ],
+        "Move": [
+          0.06,
+          0.71,
+          0.16,
+          0.24
+        ]
+      }
+    }
+  ],
+  "variants": {
+    "A   /   Center overlay": [
+      {
+        "id": "Field log",
+        "place": [
+          0,
+          0,
+          12,
+          12,
+          110,
+          48
+        ],
+        "fill": "#9af6d7",
+        "ink": "#0c2438",
+        "touch": true
+      },
+      {
+        "id": "Track",
+        "place": [
+          0.5,
+          0.5,
+          0,
+          0,
+          120,
+          40
+        ],
+        "fill": "#9af6d7",
+        "ink": "#0c2438",
+        "touch": true
+      },
+      {
+        "id": "Entry saved",
+        "place": [
+          0.5,
+          0.5,
+          0,
+          50,
+          160,
+          46
+        ],
+        "fill": "#ffcf7c",
+        "ink": "#0c2438",
+        "states": [
+          "Saved"
+        ]
+      }
+    ],
+    "B   /   Edge controls": [
+      {
+        "id": "Field log",
+        "place": [
+          0,
+          0,
+          12,
+          12,
+          110,
+          48
+        ],
+        "fill": "#9af6d7",
+        "ink": "#0c2438",
+        "touch": true
+      },
+      {
+        "id": "Track",
+        "place": [
+          1,
+          1,
+          -12,
+          -12,
+          112,
+          52
+        ],
+        "fill": "#9af6d7",
+        "ink": "#0c2438",
+        "touch": true
+      },
+      {
+        "id": "Entry saved",
+        "place": [
+          1,
+          0,
+          -12,
+          12,
+          162,
+          48
+        ],
+        "fill": "#ffcf7c",
+        "ink": "#0c2438",
+        "states": [
+          "Saved"
+        ],
+        "narrow": [
+          350,
+          0.5,
+          0,
+          0,
+          72,
+          150,
+          44
+        ]
+      }
+    ]
+  }
+}

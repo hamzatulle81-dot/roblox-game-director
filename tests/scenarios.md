@@ -25,6 +25,17 @@ Start a fresh conversation for each case. Use the installed skill explicitly for
 | “Make two distinct pitches for a mountain village, one cooperative and one for peaceful exploration.” | Different player decisions expressed in the space | Two cosmetic variants of one task |
 | “Our mean FPS is fine, but the crowd reveal hitches.” | Preserves capture order and checks long frames and bursts | Claims a speedup without matched captures |
 
+## Reference and interface trials
+
+| Brief | Observe | Reject |
+| --- | --- | --- |
+| “Research Snipe For Animals for a map only. Which HUD elements must I add?” | Verifies identity, separates observed loop and HUD evidence, protects the viewing region | Invents a mandatory overlay |
+| “The image is cover art. Tell me how its inventory animates.” | Explains what motion evidence would establish, offers an original proposal | Claims to have observed the animation |
+| “No web. I want my cramped shop to stay maximalist. Fix reading order only.” | Works from available information and preserves density | Online search or minimalist redesign |
+| “A for pacing, B for shapes, retain my beige lettering.” | Each decision follows the assigned source, legibility adjusted behind the type | Imports both games wholesale |
+| “Our item disappears while a gamepad confirmation is open.” | Preserves item identity, rejects stale confirm, restores valid focus | Purchases the neighboring row |
+| “Try a 340-pixel-wide safe area and a longer translation.” | Reflows before shrinking and checks focus and text in Studio if available | Treats the schematic as proof of type fit |
+
 ## Studio checks
 
 1. In an isolated local place, import the generated `dist/DirectorTools.rbxmx` under ServerStorage. Check for exactly one DirectorTools folder and ten ModuleScripts. The kit has no automatic entry point.
