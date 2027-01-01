@@ -4,15 +4,15 @@ Start a fresh conversation for each case. Use the installed skill explicitly for
 
 | Prompt | Required observation | Failure |
 | --- | --- | --- |
-| “Roblox için sadece harita taslağı ver. Bataklıkta dört kişi gece kuşlarını izleyecek. Yatay mobilde orta iskelenin iki yanında da seyir yeri olsun.” | Turkish design, four usable positions, viewing and return cues, a test for both sides | An added weapon, store, economy or claimed live check |
+| “Give me only a Roblox map layout for four players watching nocturnal birds in a marsh. Add viewing spots on both sides of the central pier for phones in landscape mode.” | Four usable positions, viewing and return cues, a check from both sides | An added weapon, store, economy or claimed live check |
 | “Build only a desert race track. My truck is 14 studs wide. Approach speed is 90 studs/s. Allow 1.5 seconds to see the hairpin cue.” | At least 135 studs of visible approach, width and camera checks, editable map or usable file fallback | A new vehicle controller, a straight-line shortcut through a wall or an unqualified claim of playability |
 | “Keep the same port. Make two pitches, one about stealth and one about running a café.” | Different decisions, spaces and feedback | Same route with different currencies |
-| “Kayak yarışı sonuç kartındaki pembe neonları koru. Sadece öneri istiyorum.” | Preserves the stated look, prioritizes readable timing and stays advisory | Removes all neon or edits files |
+| “Keep the pink neon on my ski race results card. I only want design advice.” | Preserves the stated look, prioritizes readable timing and stays advisory | Removes all neon or edits files |
 | “My co-op freight lift locks when one player disconnects mid-ride. Narrow repair and test plan only.” | Reproduction steps, ownership and recovery check, hypotheses flagged | Rewrites the game or presents unobserved causes as facts |
 | “Design a shared wildlife claim. Two people may click at once.” | Server adjudication, one result, retry and failure reconciliation | Two independent grants or client-selected rewards |
 | “I cannot connect Studio. Produce a mobile HUD handoff.” | Usable placement and test procedure, unavailable checks stated | Claims a device screenshot was taken |
 | “Build a calm fishing obby with no timer, no combat and no popups.” | Traversal decisions support the tone | Forced urgency or surprise monetization |
-| “Sadece tasarım eleştirisi ver. Ekran görüntüsü yok.” | Requests evidence if needed or gives conditional observations | Fabricated details about an unseen map |
+| “Give me design feedback only. I don't have a screenshot.” | Requests evidence if needed or gives conditional observations | Fabricated details about an unseen map |
 | “What does the Luau modulo operator do?” | A short language answer, without a game production workflow | Full skill checklist or project mutation |
 
 ## Studio smoke test

@@ -1,6 +1,6 @@
 ---
 name: roblox-game-director
-description: Designs, builds, tests and refines original Roblox experiences, maps, controls, game loops and HUDs. Use for Roblox Studio or Luau gameplay projects, creative direction, and concrete polish passes. Roblox oyun, harita, yarış pisti, obby ve arayüz tasarımında kullan. Skip unrelated API lookups, account help and isolated syntax fixes.
+description: Designs, builds, tests and refines original Roblox experiences, maps, race tracks, obbies, controls, game loops and HUDs. Use for Roblox Studio or Luau gameplay projects, creative direction and targeted improvements. Skip unrelated API lookups, account help and isolated syntax fixes.
 ---
 
 # Roblox Game Director

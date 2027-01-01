@@ -1,6 +1,6 @@
 # Roblox Game Director
 
-[🇹🇷 Türkçe](README.tr.md) · [Skill](skills/roblox-game-director/SKILL.md) · [Evaluation prompts](tests/scenarios.md) · [MIT](LICENSE)
+[Skill](skills/roblox-game-director/SKILL.md) · [Estimated comparison](#no-skill-vs-v1-vs-v2) · [Evaluation prompts](tests/scenarios.md) · [MIT](LICENSE)
 
 A portable skill for directing Roblox projects in **Claude Code, Claude, Codex and Roblox Studio Assistant**. It translates a brief into player decisions, spatial cues and observable checks. It works with the tools your assistant already has.
 
